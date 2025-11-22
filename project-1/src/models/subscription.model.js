@@ -1,0 +1,17 @@
+import mongoose,{Schema} from "mongoose";
+
+const subscriptionSchema = new Schema({
+
+  subscriber:{
+    type:Schema.Types.ObjectId,
+    ref:"User"
+  },
+  chanal:{
+    type:Schema.Types.ObjectId,
+    ref:"User"
+  }
+
+},{timestamps:true}
+);
+
+export const subscriber = mongoose.model("Subscriber",subscriptionSchema);
